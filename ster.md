@@ -9,3 +9,5 @@ pod sciezka `/boot/overlays/`, wiecej na stronie: https://www.raspberrypi.org/fo
 
 Na koniec dodajemy `dtoverlay=nazwaoverlaya` do pliku /boot/config.txt
 
+Skompilowane moduły jądra znajdują się w ścieżce `/lib/modules/4.9.41-v7+/kernel/drivers/`
+
