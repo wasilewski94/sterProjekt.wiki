@@ -7,3 +7,5 @@ Kompilacja overlaya do device-tree: https://www.raspberrypi.org/documentation/co
 Dodawanie do device-tree skompilowanego pliku .dtbo: 
 pod sciezka `/boot/overlays/`, wiecej na stronie: https://www.raspberrypi.org/forums/viewtopic.php?f=29&t=99401
 
+Na koniec dodajemy `dtoverlay=nazwaoverlaya` do pliku /boot/config.txt
+
