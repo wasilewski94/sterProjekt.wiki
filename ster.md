@@ -11,3 +11,8 @@ Na koniec dodajemy `dtoverlay=nazwaoverlaya` do pliku /boot/config.txt
 
 Skompilowane moduły jądra znajdują się w ścieżce `/lib/modules/4.9.41-v7+/kernel/drivers/`
 
+Aby korzystać z funkcji innegho modułu w swoim module należy oprócz EXPORT_SYMBOL_GPL przy kompilacji w Makefile'u
+dodać `KBUILD_EXTRA_SYMBOLS := /home/vilhelm/foo/Module.symvers`
+Więcej: https://stackoverflow.com/questions/16360689/invalid-parameters-error-when-trying-to-insert-module-that-accesses-exported-s
+
+
