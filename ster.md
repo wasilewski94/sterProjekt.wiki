@@ -18,5 +18,8 @@ Więcej: https://stackoverflow.com/questions/16360689/invalid-parameters-error-w
 Tutorial do tworzenia maszyny wirtualnej Raspberry Pi przy pomocy emulatora qemu:
 https://azeria-labs.com/emulate-raspberry-pi-with-qemu/
 
+Połączenie przez ssh: 
+-przy starcie qemu `-redir tcp:2222::22`
+-przy połączeniu: `ssh -p 2222 pi@localhost`
 
 
