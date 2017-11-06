@@ -22,4 +22,6 @@ Połączenie przez ssh:
 -przy starcie qemu `-redir tcp:2222::22`
 -przy połączeniu: `ssh -p 2222 pi@localhost`
 
+Aby zapewnić połączenie RPi z Internetem:
+https://raspberrypi.stackexchange.com/questions/12578/virtual-raspbian-on-qemu-unable-to-connect-to-the-internet
 
