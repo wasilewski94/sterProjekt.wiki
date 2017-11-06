@@ -15,4 +15,8 @@ Aby korzystać z funkcji innego modułu w swoim module należy oprócz EXPORT_SY
 dodać `KBUILD_EXTRA_SYMBOLS := /home/vilhelm/foo/Module.symvers`
 Więcej: https://stackoverflow.com/questions/16360689/invalid-parameters-error-when-trying-to-insert-module-that-accesses-exported-s
 
+Tutorial do tworzenia maszyny wirtualnej Raspberry Pi przy pomocy emulatora qemu:
+https://azeria-labs.com/emulate-raspberry-pi-with-qemu/
+
+
 
